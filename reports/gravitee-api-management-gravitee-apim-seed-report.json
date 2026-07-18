@@ -1,0 +1,21 @@
+{
+  "mode": "execute",
+  "contexts": {
+    "gravitee-api-management": {
+      "files_selected": 900,
+      "files_ingested": 900,
+      "chunks": 4546,
+      "bytes": 4092794
+    }
+  },
+  "totals": {
+    "files_considered": 900,
+    "files_textual": 900,
+    "chunks_ingested": 4546,
+    "errors": 0
+  },
+  "errors": [],
+  "manifest": "/Users/akhil.kumar/Gravitee/ai_tool/gravitee-local-tooling/manifests/generated/gravitee-api-management-gravitee-apim.json",
+  "api_url": "http://localhost:8000",
+  "timestamp": 1781117347
+}

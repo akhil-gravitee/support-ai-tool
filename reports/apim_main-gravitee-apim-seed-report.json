@@ -1,0 +1,14 @@
+{
+  "mode": "execute",
+  "contexts": {},
+  "totals": {
+    "files_considered": 0,
+    "files_textual": 0,
+    "chunks_ingested": 0,
+    "errors": 0
+  },
+  "errors": [],
+  "manifest": "/Users/akhil.kumar/Gravitee/ai_tool/gravitee-local-tooling/manifests/generated/apim_main-gravitee-apim.json",
+  "api_url": "http://localhost:8000",
+  "timestamp": 1780055116
+}

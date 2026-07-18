@@ -1,0 +1,67 @@
+{
+  "contexts": [
+    {
+      "name": "gravitee-local-tooling",
+      "source": "repo/gravitee-local-tooling",
+      "root": "/Users/akhil.kumar/Gravitee/ai_tool/gravitee-local-tooling",
+      "include": [
+        "AGENTS.md",
+        "**/AGENTS.md",
+        ".agent-rules/**/*.md",
+        "README*",
+        "**/README*",
+        "CONTRIBUTING*",
+        "SECURITY*",
+        "pom.xml",
+        "**/pom.xml",
+        "package.json",
+        "**/package.json",
+        "angular.json",
+        "tsconfig*.json",
+        ".github/**/*.md",
+        ".github/**/*.yml",
+        ".github/**/*.yaml",
+        "docs/**/*.md",
+        "docs/**/*.adoc",
+        "src/main/**/*.java",
+        "src/test/**/*.java",
+        "src/**/*.ts",
+        "src/**/*.html",
+        "src/**/*.scss"
+      ],
+      "exclude": [
+        "**/.git/**",
+        "**/target/**",
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/build/**",
+        "**/.angular/**",
+        "**/.cache/**",
+        "**/__pycache__/**",
+        "**/*.pyc",
+        "**/*.class",
+        "**/*.jar",
+        "**/*.zip",
+        "**/*.tar",
+        "**/*.gz",
+        "**/*.png",
+        "**/*.jpg",
+        "**/*.jpeg",
+        "**/*.gif",
+        "**/*.pdf",
+        "**/*.key",
+        "**/*.crt",
+        "**/*.jks",
+        "**/*.p12"
+      ],
+      "max_files": 500,
+      "max_bytes": 300000,
+      "metadata": {
+        "kind": "codebase",
+        "profile": "default",
+        "repo": "gravitee-local-tooling",
+        "generated_by": "local-tooling"
+      }
+    }
+  ]
+}

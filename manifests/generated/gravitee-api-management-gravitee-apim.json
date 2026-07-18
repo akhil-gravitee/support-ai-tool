@@ -1,0 +1,71 @@
+{
+  "contexts": [
+    {
+      "name": "gravitee-api-management",
+      "source": "repo/gravitee-api-management",
+      "root": "/Users/akhil.kumar/Gravitee/ai_tool/gravitee-api-management",
+      "include": [
+        "AGENTS.md",
+        ".agent-rules/**/*.md",
+        "README.md",
+        "CONTRIBUTING.adoc",
+        "SECURITY.md",
+        "pom.xml",
+        "gravitee-apim-*/AGENTS.md",
+        "gravitee-apim-*/pom.xml",
+        "gravitee-apim-*/README*",
+        "gravitee-apim-rest-api/**/src/main/java/**/*Resource.java",
+        "gravitee-apim-rest-api/**/src/main/java/**/*Service*.java",
+        "gravitee-apim-rest-api/**/src/test/java/**/*Service*Test.java",
+        "gravitee-apim-gateway/**/src/main/java/**/*Service*.java",
+        "gravitee-apim-gateway/**/src/main/java/**/*Manager*.java",
+        "gravitee-apim-definition/**/src/main/java/**/*.java",
+        "gravitee-apim-console-webui/AGENTS.md",
+        "gravitee-apim-console-webui/package.json",
+        "gravitee-apim-console-webui/src/**/mcp/**/*.ts",
+        "gravitee-apim-console-webui/src/**/mcp/**/*.html",
+        "gravitee-apim-console-webui/src/**/*mcp*.ts",
+        "gravitee-apim-console-webui/src/**/*mcp*.html",
+        "gravitee-apim-portal-webui-next/AGENTS.md",
+        "gravitee-apim-portal-webui-next/package.json",
+        "gravitee-apim-portal-webui-next/src/**/*mcp*.ts",
+        "gravitee-apim-portal-webui-next/src/**/*mcp*.html",
+        "docker/quick-setup/**/README*",
+        "docker/quick-setup/**/docker-compose.yml"
+      ],
+      "exclude": [
+        "**/.git/**",
+        "**/target/**",
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/build/**",
+        "**/.angular/**",
+        "**/.cache/**",
+        "**/__pycache__/**",
+        "**/*.pyc",
+        "**/*.class",
+        "**/*.jar",
+        "**/*.zip",
+        "**/*.tar",
+        "**/*.gz",
+        "**/*.png",
+        "**/*.jpg",
+        "**/*.jpeg",
+        "**/*.gif",
+        "**/*.pdf",
+        "**/*.key",
+        "**/*.crt",
+        "**/*.jks",
+        "**/*.p12"
+      ],
+      "max_files": 900,
+      "max_bytes": 300000,
+      "metadata": {
+        "kind": "codebase",
+        "profile": "gravitee-apim",
+        "repo": "gravitee-api-management",
+        "generated_by": "local-tooling"
+      }
+    }
+  ]
+}
